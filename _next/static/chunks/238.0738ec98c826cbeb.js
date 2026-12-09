@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[238],{4238:function(t,n,e){function i(t){let n=arguments.length>1&&void 0!==arguments[1]?arguments[1]:"ok";window.dispatchEvent(new CustomEvent("aviso",{detail:{text:t,kind:n}}))}e.r(n),e.d(n,{toast:function(){return i}})}}]);
