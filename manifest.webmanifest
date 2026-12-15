@@ -1,0 +1,29 @@
+{
+ "name": "Cotizaciones · Silva Herramientas",
+ "short_name": "Silva",
+ "description": "Cotizaciones, órdenes de compra y prefacturas de Silva Herramientas",
+ "start_url": "/silva-cotizaciones/",
+ "scope": "/silva-cotizaciones/",
+ "display": "standalone",
+ "background_color": "#f4f7f5",
+ "theme_color": "#119139",
+ "lang": "es-MX",
+ "icons": [
+  {
+   "src": "/silva-cotizaciones/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/silva-cotizaciones/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/silva-cotizaciones/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
