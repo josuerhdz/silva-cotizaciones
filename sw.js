@@ -5,7 +5,7 @@
  * - Código con huella en el nombre (_next/static): la copia guardada; nunca cambia.
  * Solo atiende archivos del propio sitio; Firebase y Google van directo.
  */
-const CACHE = "silva-sitio-53cd2dcd0413";
+const CACHE = "silva-sitio-f721e93690ce";
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, "");
 const PAGES = ["/", "/cotizaciones/", "/ordenes/", "/clientes/", "/recordatorios/", "/estadisticas/", "/configuracion/"];
 
